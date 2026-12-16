@@ -1,4 +1,4 @@
-"""UMN-only chat and search adapter. All inference here is explicit and text-only."""
+"""UMN-only adapter for explicit chat, short audio and search requests."""
 
 import argparse
 import base64
@@ -118,7 +118,7 @@ class Gateway:
         ):
             raise ValueError("Invalid concurrency, timeout, token limit or retries")
         self.limits = limits or Limits(
-            int(setting("UMN_REQUEST_LIMIT", "350")),
+            int(setting("UMN_REQUEST_LIMIT", "550")),
             float(setting("UMN_BUDGET_USD", "3")),
         )
         rates = [setting(k) for k in ("UMN_INPUT_USD_PER_M", "UMN_OUTPUT_USD_PER_M")]
@@ -245,6 +245,14 @@ class Gateway:
         if use_cache:
             return cached([self.base, "rerank-v2", body, self.rates], invoke)
         return invoke()
+
+    def search_tools(self):
+        """Record availability without exposing tool names or provider settings."""
+        data, meta = exchange(self, "/search_tools/list", "discovery", 0)
+        for field in ("search_tools", "data", "tools"):
+            if isinstance(data.get(field), list):
+                return {"listed": len(data[field]), "metadata": meta}
+        raise RemoteError("Unknown search tool listing format", meta)
 
     def search(self, query, limit):
         if not self.tool or self.search_price is None or not self.search_price > 0:

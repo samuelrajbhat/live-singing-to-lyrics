@@ -10,7 +10,7 @@ from .remote import RemoteError
 
 
 class Limits:
-    def __init__(self, limit=350, budget=3.0, path=Path(".cache/umn-ledger.sqlite3")):
+    def __init__(self, limit=550, budget=3.0, path=Path(".cache/umn-ledger.sqlite3")):
         if limit < 0 or not math.isfinite(budget) or budget < 0:
             raise ValueError("Limits must be finite and nonnegative")
         self.limit = limit

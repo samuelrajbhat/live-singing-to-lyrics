@@ -123,6 +123,8 @@ def exchange(gateway, route, model, amount, *, body=None, audio=None, params=Non
             if status == 200:
                 try:
                     raw = res.json()
+                    if route == "/search_tools/list" and isinstance(raw, list):
+                        raw = {"search_tools": raw}
                     if not isinstance(raw, dict) or "error" in raw:
                         raise ValueError
                 except ValueError:

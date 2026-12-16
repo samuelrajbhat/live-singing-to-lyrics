@@ -44,6 +44,7 @@ def check(out, models, providers):
                 "/chat/completions",
                 "/audio/transcriptions",
                 "/search",
+                "/search_tools/list",
                 "/embeddings",
             )
             if p in spec
@@ -56,6 +57,12 @@ def check(out, models, providers):
         result["discovery"] = {"error": str(exc), "metadata": exc.meta}
         write_json(out, result)
         return result
+    try:
+        result["search_tools"] = g.search_tools()
+    except RemoteError as exc:
+        result["search_tools"] = {"error": str(exc), "metadata": exc.meta}
+    result["limits"] = g.limits.summary()
+    write_json(out, result)
     for name in [*models, *providers]:
         is_audio = name in providers
         model = c["available"][name]["model"] if is_audio else name

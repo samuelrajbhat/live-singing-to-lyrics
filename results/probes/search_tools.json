@@ -1,0 +1,20 @@
+{
+  "error": "HTTP 403",
+  "metadata": {
+    "at": "2026-12-16T22:49:45.888167+00:00",
+    "attempts": 1,
+    "requested": "discovery",
+    "endpoint": "/search_tools/list",
+    "history": [
+      {
+        "status": 403,
+        "ms": 120.18770000031509,
+        "reserved_usd": 0,
+        "estimated_usd": null
+      }
+    ],
+    "estimated_usd": null,
+    "http_status": 403,
+    "remote_ms": 126.88940000043658
+  }
+}

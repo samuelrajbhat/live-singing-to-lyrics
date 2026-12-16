@@ -1,0 +1,13 @@
+{
+  "inputs": {
+    "results/experiment_a": "5b673ef091e58a822529613d0530d7c0b9596d7348b6703e962c5cbd89f36e9e",
+    "results/a_gemini": "d35b961aaa01ac13f5dd4afa7b293f4bee281b9b5a9d37e228aa914dbc1736b3"
+  },
+  "unavailable": {},
+  "failures": [],
+  "eligible": 156,
+  "paired_n": 156,
+  "reviewed_clean_windows": 0,
+  "review_sha256": null,
+  "reference_type": "annotation_provisional"
+}

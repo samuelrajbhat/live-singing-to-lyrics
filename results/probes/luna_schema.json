@@ -1,0 +1,174 @@
+{
+  "timestamp": "2026-12-16T22:40:51.167654+00:00",
+  "checks": {
+    "gpt-6-luna": {
+      "ranking": [
+        "a",
+        "b"
+      ],
+      "metadata": {
+        "at": "2026-12-16T22:40:51.652983+00:00",
+        "attempts": 1,
+        "requested": "gpt-6-luna",
+        "endpoint": "/chat/completions",
+        "history": [
+          {
+            "status": 200,
+            "ms": 1657.7531000002637,
+            "reserved_usd": 0.0005187999999999999,
+            "estimated_usd": 3.45e-05
+          }
+        ],
+        "estimated_usd": 3.45e-05,
+        "http_status": 200,
+        "model": "gpt-6-luna",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 185,
+          "total_tokens": 217,
+          "prompt_tokens_details": {
+            "audio_tokens": 0,
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "audio_tokens": 0,
+            "reasoning_tokens": 12
+          }
+        },
+        "cost_source": "gateway_header",
+        "remote_ms": 1664.4392999996853
+      },
+      "status": "validated"
+    }
+  },
+  "base": "https://api.aigateway.umn.edu",
+  "authentication": "Authorization Bearer",
+  "routes": {
+    "/models": {
+      "get": {
+        "request": [],
+        "success": [
+          "application/json"
+        ]
+      }
+    },
+    "/chat/completions": {
+      "post": {
+        "request": [
+          "application/json"
+        ],
+        "success": [
+          "application/json"
+        ]
+      }
+    },
+    "/audio/transcriptions": {
+      "post": {
+        "request": [
+          "multipart/form-data"
+        ],
+        "success": [
+          "application/json"
+        ]
+      }
+    },
+    "/search": {
+      "post": {
+        "request": [],
+        "success": [
+          "application/json"
+        ]
+      }
+    },
+    "/embeddings": {
+      "post": {
+        "request": [
+          "application/json"
+        ],
+        "success": [
+          "application/json"
+        ]
+      }
+    }
+  },
+  "discovery": {
+    "timestamp": "2026-12-16T22:40:51.623781+00:00",
+    "base": "https://api.aigateway.umn.edu",
+    "model_count": 54,
+    "catalog_sha256": "3ef1fa6c36c4dcaee5b41d4b074618749f49987438ee699b60d3156c0cb0b248",
+    "missing_aliases": [],
+    "listed_provider_ids": [],
+    "modes": {
+      "mantle-gpt-6.1-sol": "responses",
+      "mantle-gpt-6-astra": "responses",
+      "gpt-6.1-sol": "chat",
+      "zai.glm-5": "chat",
+      "zai.glm-4.7": "chat",
+      "zai.glm-4.7-flash": "chat",
+      "mantle-gpt-6-sol": "responses",
+      "gemini-3.1-pro-preview": "chat",
+      "gemini-3.5-transcribe-preview": "audio_transcription",
+      "gemini-3.5-flash-lite": "chat",
+      "gpt-5.6-terra": "responses",
+      "mantle-gpt-6-luna": "responses",
+      "gpt-6-astra": "chat",
+      "gemini-4-argon": "chat",
+      "gemini-3.5-transcribe-live-preview": "audio_transcription",
+      "gemini-4-hydrogen": "chat",
+      "text-embedding-3-large": "embedding",
+      "gemini-3.8-live": "realtime",
+      "gpt-6.1-terra": "chat",
+      "gemini-4-carbon": "chat",
+      "gemini-live-2.5-flash-native-audio": "realtime",
+      "gpt-5.4-nano": "chat",
+      "gemini-3.5-transcribe": "audio_transcription",
+      "gemini-4-neon": "chat",
+      "kimi-k2.6": "chat",
+      "mistral-medium-3-5": "chat",
+      "gpt-audio-1.5": "chat",
+      "gpt-5.5": "chat",
+      "llama4-maverick-17b-instruct-v1:0": "chat",
+      "gpt-5.4-mini": "chat",
+      "gpt-5.4-pro": "responses",
+      "llama4-scout-17b-instruct-v1:0": "chat",
+      "gpt-realtime-2.1": "realtime",
+      "mantle-gpt-5.4": "responses",
+      "gpt-6-sol": "chat",
+      "gpt-realtime-2.1-mini": "realtime",
+      "mantle-gpt-6.1-terra": "responses",
+      "mantle-gpt-5.5": "responses",
+      "gpt-6-luna": "chat",
+      "gpt-realtime-1.5": "realtime",
+      "gpt-5.4": "chat",
+      "mantle-gpt-5.6-sol": "responses",
+      "mantle-gpt-5.6-luna": "responses",
+      "gemini-3.7-flash": "chat"
+    },
+    "metadata": {
+      "at": "2026-12-16T22:40:51.501024+00:00",
+      "attempts": 1,
+      "requested": "discovery",
+      "endpoint": "/models",
+      "history": [
+        {
+          "status": 200,
+          "ms": 106.79700000036974,
+          "reserved_usd": 0,
+          "estimated_usd": 0
+        }
+      ],
+      "estimated_usd": 0,
+      "http_status": 200,
+      "usage": {},
+      "cost_source": "discovery",
+      "remote_ms": 116.08609999984765
+    }
+  },
+  "limits": {
+    "attempts": 74,
+    "estimated_usd": 0.06747260000000001,
+    "unpriced_reserves_usd": 0.1235547,
+    "request_limit": 350,
+    "budget_usd": 3.0
+  }
+}

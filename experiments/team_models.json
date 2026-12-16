@@ -1,0 +1,226 @@
+{
+  "source_file": "UMN_GATEWAY_MODELS.txt",
+  "source_sha256": "3ef1fa6c36c4dcaee5b41d4b074618749f49987438ee699b60d3156c0cb0b248",
+  "models": {
+    "gemini-3.5-transcribe": {
+      "provider_identifier": "vertex_ai/gemini-3.5-transcribe",
+      "input_usd": 2.0,
+      "output_usd": 12.0
+    },
+    "gemini-3.5-transcribe-preview": {
+      "provider_identifier": "vertex_ai/gemini-3.5-transcribe-preview",
+      "input_usd": 2.0,
+      "output_usd": 12.0
+    },
+    "gemini-3.5-transcribe-live-preview": {
+      "provider_identifier": "vertex_ai/gemini-3.5-transcribe-live-preview",
+      "input_usd": 3.5,
+      "output_usd": 21.0
+    },
+    "gpt-audio-1.5": {
+      "provider_identifier": "azure/gpt-audio-1.5",
+      "input_usd": 2.5,
+      "output_usd": 10.0
+    },
+    "gpt-realtime-2.1": {
+      "provider_identifier": "azure/gpt-realtime-2.1",
+      "input_usd": 4.0,
+      "output_usd": 24.0
+    },
+    "gpt-realtime-2.1-mini": {
+      "provider_identifier": "azure/gpt-realtime-2.1-mini",
+      "input_usd": 0.6,
+      "output_usd": 2.4
+    },
+    "gemini-3.8-live": {
+      "provider_identifier": "vertex_ai/gemini-3.8-live",
+      "input_usd": 0.75,
+      "output_usd": 4.5
+    },
+    "gemini-live-2.5-flash-native-audio": {
+      "provider_identifier": "gemini-live-2.5-flash-native-audio",
+      "input_usd": 0.5,
+      "output_usd": 2.0
+    },
+    "gpt-realtime-1.5": {
+      "provider_identifier": "azure/gpt-realtime-1.5",
+      "input_usd": 4.0,
+      "output_usd": 16.0
+    },
+    "gpt-6.1-sol": {
+      "provider_identifier": "azure_ai/gpt-6.1-sol",
+      "input_usd": 2.0,
+      "output_usd": 10.0
+    },
+    "gpt-6.1-terra": {
+      "provider_identifier": "azure_ai/gpt-6.1-terra",
+      "input_usd": 1.0,
+      "output_usd": 5.0
+    },
+    "gpt-6-luna": {
+      "provider_identifier": "azure_ai/gpt-6-luna",
+      "input_usd": 0.1,
+      "output_usd": 0.5
+    },
+    "gpt-6-sol": {
+      "provider_identifier": "azure_ai/gpt-6-sol",
+      "input_usd": 2.0,
+      "output_usd": 10.0
+    },
+    "gpt-6-astra": {
+      "provider_identifier": "gpt-6-astra",
+      "input_usd": 10.0,
+      "output_usd": 50.0
+    },
+    "gpt-5.5": {
+      "provider_identifier": "gpt-5.5",
+      "input_usd": 5.0,
+      "output_usd": 30.0
+    },
+    "gpt-5.4": {
+      "provider_identifier": "gpt-5.4",
+      "input_usd": 2.5,
+      "output_usd": 15.0
+    },
+    "gpt-5.4-mini": {
+      "provider_identifier": "gpt-5.4-mini",
+      "input_usd": 0.75,
+      "output_usd": 4.5
+    },
+    "gpt-5.4-nano": {
+      "provider_identifier": "gpt-5.4-nano",
+      "input_usd": 0.2,
+      "output_usd": 1.25
+    },
+    "gpt-5.4-pro": {
+      "provider_identifier": "gpt-5.4-pro",
+      "input_usd": 30.0,
+      "output_usd": 180.0
+    },
+    "gemini-4-argon": {
+      "provider_identifier": "vertex_ai/gemini-4-argon",
+      "input_usd": 4.0,
+      "output_usd": 20.0
+    },
+    "gemini-4-carbon": {
+      "provider_identifier": "vertex_ai/gemini-4-carbon",
+      "input_usd": 4.0,
+      "output_usd": 20.0
+    },
+    "gemini-4-neon": {
+      "provider_identifier": "vertex_ai/gemini-4-neon",
+      "input_usd": 3.0,
+      "output_usd": 15.0
+    },
+    "gemini-4-hydrogen": {
+      "provider_identifier": "vertex_ai/gemini-4-hydrogen",
+      "input_usd": 1.5,
+      "output_usd": 7.5
+    },
+    "gemini-3.7-flash": {
+      "provider_identifier": "gemini-3.7-flash",
+      "input_usd": 0.75,
+      "output_usd": 3.75
+    },
+    "gemini-3.5-flash-lite": {
+      "provider_identifier": "gemini-3.5-flash-lite",
+      "input_usd": 0.3,
+      "output_usd": 2.5
+    },
+    "gemini-3.1-pro-preview": {
+      "provider_identifier": "gemini-3.1-pro-preview",
+      "input_usd": 2.0,
+      "output_usd": 12.0
+    },
+    "zai.glm-5": {
+      "provider_identifier": "zai.glm-5",
+      "input_usd": 1.0,
+      "output_usd": 3.2
+    },
+    "zai.glm-4.7": {
+      "provider_identifier": "zai.glm-4.7",
+      "input_usd": 0.6,
+      "output_usd": 2.2
+    },
+    "zai.glm-4.7-flash": {
+      "provider_identifier": "zai.glm-4.7-flash",
+      "input_usd": 0.07,
+      "output_usd": 0.4
+    },
+    "kimi-k2.6": {
+      "provider_identifier": "azure_ai/kimi-k2.6",
+      "input_usd": 0.95,
+      "output_usd": 4.0
+    },
+    "mistral-medium-3-5": {
+      "provider_identifier": "azure_ai/mistral-medium-3-5",
+      "input_usd": 1.5,
+      "output_usd": 7.5
+    },
+    "llama4-maverick-17b-instruct-v1:0": {
+      "provider_identifier": "us.meta.llama4-maverick-17b-instruct-v1:0",
+      "input_usd": 0.24,
+      "output_usd": 0.97
+    },
+    "llama4-scout-17b-instruct-v1:0": {
+      "provider_identifier": "us.meta.llama4-scout-17b-instruct-v1:0",
+      "input_usd": 0.17,
+      "output_usd": 0.66
+    },
+    "mantle-gpt-6.1-sol": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-6.1-sol",
+      "input_usd": 2.2,
+      "output_usd": 11.0
+    },
+    "mantle-gpt-6.1-terra": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-6.1-terra",
+      "input_usd": 1.1,
+      "output_usd": 5.5
+    },
+    "mantle-gpt-6-sol": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-6-sol",
+      "input_usd": 2.2,
+      "output_usd": 11.0
+    },
+    "mantle-gpt-6-luna": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-6-luna",
+      "input_usd": 0.11,
+      "output_usd": 0.55
+    },
+    "mantle-gpt-6-astra": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-6-astra",
+      "input_usd": 11.0,
+      "output_usd": 55.0
+    },
+    "gpt-5.6-terra": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-5.6-terra",
+      "input_usd": 2.2,
+      "output_usd": 13.2
+    },
+    "mantle-gpt-5.6-sol": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-5.6-sol",
+      "input_usd": 5.5,
+      "output_usd": 33.0
+    },
+    "mantle-gpt-5.6-luna": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-5.6-luna",
+      "input_usd": 0.22,
+      "output_usd": 1.32
+    },
+    "mantle-gpt-5.5": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-5.5",
+      "input_usd": 5.5,
+      "output_usd": 33.0
+    },
+    "mantle-gpt-5.4": {
+      "provider_identifier": "bedrock_mantle/openai.gpt-5.4",
+      "input_usd": 2.75,
+      "output_usd": 16.5
+    },
+    "text-embedding-3-large": {
+      "provider_identifier": "azure_ai/text-embedding-3-large",
+      "input_usd": 0.13,
+      "output_usd": 0.0
+    }
+  }
+}

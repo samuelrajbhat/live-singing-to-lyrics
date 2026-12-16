@@ -1,0 +1,76 @@
+{
+  "started": "2026-12-16T21:55:57.598598+00:00",
+  "asr": "results/asr",
+  "transcript_sha256": "a34a9eb111ce7748d002bcc259501f013407a2d6673656afdf84b5701f8caf0e",
+  "requested": [
+    "exact",
+    "fuzzy",
+    "wikipedia"
+  ],
+  "configuration": {
+    "asr": {
+      "model": "Systran/faster-whisper-base.en",
+      "revision": "3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 4,
+      "decode": {
+        "language": "en",
+        "beam_size": 3,
+        "temperature": 0,
+        "condition_on_previous_text": false,
+        "vad_filter": false,
+        "without_timestamps": true
+      }
+    },
+    "order_seed": 5511,
+    "bootstrap_seed": 20261216,
+    "bootstrap_n": 5000,
+    "retrieval": {
+      "k": 5,
+      "min_words": 3,
+      "length_ratios": [
+        0.75,
+        1,
+        1.25
+      ],
+      "thresholds": [
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85,
+        90,
+        95
+      ]
+    },
+    "web": {
+      "query_words": 8,
+      "max_results": 10
+    }
+  },
+  "source": {
+    "src/__init__.py": "e0579203a808b1367178a36c624c149dd128996aa0f73df39e07875a2fe782b0",
+    "src/audio.py": "dd30003c43d9be46ae8719dfb4a3608793d893e2b00148f6924a581e9745d8bd",
+    "src/demo.py": "5d5f7454d061a5b57a20cd8040c9534f30e95e23fee6350c22f575ffda633d6f",
+    "src/evaluate.py": "8a1e176d48b7d5f3d928543814595a232cd849c32f6d66c1fee91b7e00ddc560",
+    "src/fetch.py": "4d64917e4545ce24edb0cb141299b48f915257e107c8f92acb21a3179d41b6f5",
+    "src/io_utils.py": "c48702685b8dd1612d8bd0cb989914a27f95327a0f5b056e9ed907404a318ca1",
+    "src/llm_client.py": "f47076f0d0b667be931991c9ad16bc6f0c66d3c1e791560dda822eb8863893c8",
+    "src/local_lm.py": "4ec89db98dd083077e52e567b6ca2fddbba7c2f7e6f0f877f09801dc4551bc27",
+    "src/matching.py": "0e0b0765d9e777c03e7a3a71dffdca380445e0888a05760df4fb51d2525cde4d",
+    "src/prepare.py": "f876485dc7e90cb5f4afba7490d5081d23071b7abdfb4b7cbe0cd609c12c7ba6",
+    "src/remote.py": "4d3227612347916c56900f9dc0a1b043d25f0df28128eab4c5d0b0f068a20355",
+    "src/report.py": "abd80f46267ab23981223fc0bb488b9a3f2597c3f18d9517e4ade285e2908ba7",
+    "src/statistics.py": "e793e954ac2991fdcea4279e50aa50d3cde68a353499e386900d9627171bb83f",
+    "src/transcribe.py": "53f90733a05093249e1203ea74be72b492e52e892c367b050efa242d529caa8a",
+    "src/web_search.py": "701c58113c9e9594aa38a3f8e659cad408e6d0b2a1e4f9ab467685221aa04a88"
+  },
+  "threshold": 60,
+  "finished": "2026-12-16T21:58:03.597150+00:00",
+  "predictions_sha256": "13f7dd9b39b9d6e682e6dd1a818220c7f2cd3d3c06d2f879ce32b30f0b3427ac",
+  "test_count": 156
+}

@@ -1,0 +1,43 @@
+{
+  "error": "Invalid ranking",
+  "metadata": {
+    "at": "2026-12-16T22:40:12.431712+00:00",
+    "attempts": 1,
+    "requested": "gpt-6-luna",
+    "endpoint": "/chat/completions",
+    "history": [
+      {
+        "status": 200,
+        "ms": 30.689199999869743,
+        "reserved_usd": 0.0005067,
+        "estimated_usd": 3.08e-05
+      }
+    ],
+    "estimated_usd": 3.08e-05,
+    "http_status": 200,
+    "model": "gpt-6-luna",
+    "usage": {
+      "completion_tokens": 28,
+      "prompt_tokens": 168,
+      "total_tokens": 196,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "reasoning_tokens": 10
+      }
+    },
+    "cost_source": "catalog_token_estimate",
+    "remote_ms": 36.358499999550986
+  },
+  "requested": "gpt-6-luna",
+  "limits": {
+    "attempts": 31,
+    "estimated_usd": 0.0176941,
+    "unpriced_reserves_usd": 0.1133967,
+    "request_limit": 350,
+    "budget_usd": 3.0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "error": "HTTP 422",
+  "metadata": {
+    "at": "2026-12-16T22:25:51.473659+00:00",
+    "attempts": 1,
+    "requested": "gpt-6.1-sol",
+    "endpoint": "/chat/completions",
+    "history": [
+      {
+        "status": 422,
+        "ms": 35.36499999972875,
+        "reserved_usd": 0.010136,
+        "estimated_usd": null
+      }
+    ],
+    "estimated_usd": null,
+    "http_status": 422,
+    "remote_ms": 41.12569999961124
+  },
+  "requested": "gpt-6.1-sol",
+  "limits": {
+    "attempts": 2,
+    "estimated_usd": 0.0,
+    "unpriced_reserves_usd": 0.010136,
+    "request_limit": 350,
+    "budget_usd": 3.0
+  }
+}

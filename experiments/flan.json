@@ -1,0 +1,26 @@
+{
+  "model": "Xenova/flan-t5-base",
+  "revision": "c6a1b98a4a35e1063d88edaceef4dc52cf3b2784",
+  "weights": {
+    "tokenizer.json": "d7af4599a1914d04aaf44839418757f40ccca4c78033edeba369484978378335",
+    "onnx/encoder_model_quantized.onnx": "ea3f6bf594f5e4133311a59d54d3471ae2440bbe613bca398248c2bd32a5b6ec",
+    "onnx/decoder_model_quantized.onnx": "da32795e448c704c40a9bfd52eb0aefb3cd976555d0747ed0227c6653bad0410"
+  },
+  "threads": 4,
+  "prompt": "Singing transcript: {query}\nSong lyrics: {passage}\nDo these words come from the same song, allowing for some transcription mistakes? Answer yes or no.",
+  "thresholds": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    95,
+    99,
+    100
+  ]
+}

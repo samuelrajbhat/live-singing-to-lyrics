@@ -1,0 +1,102 @@
+{
+  "started": "2026-12-16T21:53:00.292419+00:00",
+  "state": {
+    "inputs": {
+      "data/manifest.csv": "adb5b79da7ed3f035e5e96c6a5f037b2adb848b167cd25286927d524263e5904",
+      "data/catalog.json": "4af8add7790fbf3f382d83472faa5fd670994b3d472f39392c77496618dad1e1",
+      "experiments/csd.json": "cf77afaff5839209efa2e79b0dbb8462c89722cb8110f28b2050c7a1d08f62e0",
+      "experiments/study.json": "00791ae597e3d20c31df45703574ae332ff3733cb7c793e694281f500b7c681a",
+      "src/audio.py": "dd30003c43d9be46ae8719dfb4a3608793d893e2b00148f6924a581e9745d8bd",
+      "src/transcribe.py": "53f90733a05093249e1203ea74be72b492e52e892c367b050efa242d529caa8a",
+      "src/matching.py": "0e0b0765d9e777c03e7a3a71dffdca380445e0888a05760df4fb51d2525cde4d",
+      "src/prepare.py": "f876485dc7e90cb5f4afba7490d5081d23071b7abdfb4b7cbe0cd609c12c7ba6"
+    },
+    "asr": {
+      "model": "Systran/faster-whisper-base.en",
+      "revision": "3d3d5dee26484f91867d81cb899cfcf72b96be6c",
+      "device": "cpu",
+      "compute_type": "int8",
+      "cpu_threads": 4,
+      "decode": {
+        "language": "en",
+        "beam_size": 3,
+        "temperature": 0,
+        "condition_on_previous_text": false,
+        "vad_filter": false,
+        "without_timestamps": true
+      }
+    },
+    "weights": {
+      "config.json": "f3bc3821e9fc76a27bae538e11ae5b677dcdd352b4600429ce7951d398569aeb",
+      "model.bin": "2a166925539a16005f14ff328359f9b9adb9dc4fb631bb3b227526862e93e2ef",
+      "tokenizer.json": "929c5252409436dce1b38a75d1abbcb5e132d170d8e324e4e04ed915fa2d22df",
+      "vocabulary.txt": "ff77588746d3a2595d32ab5b69ffd7b95ce2441ac57533cb66fc3eb575a115cf"
+    },
+    "hardware": {
+      "platform": "Windows-11-10.0.26300-SP0",
+      "cpu": "11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz",
+      "physical_cores": 4,
+      "memory_kib": 16160132,
+      "graphics": [
+        "Meta Virtual Monitor",
+        "Intel(R) Iris(R) Xe Graphics"
+      ]
+    },
+    "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+    "packages": {
+      "anyio": "4.16.0",
+      "av": "16.1.0",
+      "certifi": "2026.11.20",
+      "cffi": "2.1.1",
+      "click": "8.5.1",
+      "colorama": "0.4.6",
+      "contourpy": "1.4.0",
+      "ctranslate2": "4.9.3",
+      "cycler": "0.12.1",
+      "faster-whisper": "1.2.1",
+      "filelock": "4.6.1",
+      "flatbuffers": "26.12.11",
+      "fonttools": "4.69.1",
+      "fsspec": "2026.9.0",
+      "h11": "0.16.0",
+      "hf-xet": "1.8.2",
+      "httpcore": "1.0.9",
+      "httpcore2": "2.18.1",
+      "httpx": "0.29.0",
+      "httpx2": "2.18.1",
+      "huggingface_hub": "2.7.0",
+      "idna": "3.22",
+      "iniconfig": "2.3.1",
+      "jiwer": "4.0.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.5",
+      "onnxruntime": "1.32.0",
+      "packaging": "26.4",
+      "pillow": "13.0.0",
+      "pip": "26.2.1",
+      "pluggy": "1.7.0",
+      "protobuf": "7.37.0",
+      "pycparser": "3.12",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.4",
+      "pytest": "9.2.0",
+      "python-dateutil": "4.0.0",
+      "python-dotenv": "1.2.4",
+      "PyYAML": "6.0.5",
+      "RapidFuzz": "3.14.7",
+      "ruff": "0.17.7",
+      "sounddevice": "0.5.6",
+      "soundfile": "0.14.0",
+      "tokenizers": "0.23.3",
+      "tqdm": "4.70.2",
+      "truststore": "0.10.5",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6"
+    }
+  },
+  "configuration": {
+    "experiments/csd.json": "cf77afaff5839209efa2e79b0dbb8462c89722cb8110f28b2050c7a1d08f62e0",
+    "experiments/study.json": "00791ae597e3d20c31df45703574ae332ff3733cb7c793e694281f500b7c681a"
+  }
+}

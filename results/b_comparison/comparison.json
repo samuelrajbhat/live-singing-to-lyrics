@@ -1,0 +1,19 @@
+{
+  "runs": {
+    "gpt-6.1-sol": {
+      "folder": "results/b_sol_recovered",
+      "sha256": "638e554d7d73263b052d95a618ae44208cf946712e078111a571572c8aea102a"
+    },
+    "gpt-6-luna": {
+      "folder": "results/b_luna_recovered",
+      "sha256": "74451d3e4d4e0e07d5c8478c8abff9308a0d7bcd822d0691565fb2b2f519c5ec"
+    }
+  },
+  "excluded_clips": [
+    "en022a_15_clean",
+    "en036a_10_noise",
+    "en040a_15_clean"
+  ],
+  "bootstrap_seed": 20261216,
+  "draws": 5000
+}

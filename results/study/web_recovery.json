@@ -1,0 +1,375 @@
+{
+  "at": "2026-12-16T21:58:15.765928+00:00",
+  "parent": "13f7dd9b39b9d6e682e6dd1a818220c7f2cd3d3c06d2f879ce32b30f0b3427ac",
+  "replacements": {
+    "en004a_10_clean": {
+      "clip": "en004a_10_clean",
+      "song_id": "en004",
+      "seconds": 10,
+      "known": true,
+      "condition": "clean",
+      "S": 2,
+      "D": 0,
+      "I": 0,
+      "N": 27,
+      "wer": 0.07407407407407407,
+      "asr_ms": 739.1582000000199,
+      "decode_ms": 16.123300000799645,
+      "method": "wikipedia",
+      "status": "abstained",
+      "error": null,
+      "ranking": [],
+      "top1": 0,
+      "top3": 0,
+      "rejected": null,
+      "pool_hit": null,
+      "retrieval_ms": null,
+      "processing_ms": null,
+      "cached": true,
+      "attempts": 1,
+      "estimated_usd": 0.0,
+      "metadata": {
+        "at": "2026-12-16T21:56:40.710751+00:00",
+        "attempts": 0,
+        "http_status": 200,
+        "remote_ms": 286.95580000021437,
+        "estimated_usd": 0.0,
+        "request_hash": "00568d99226e83b8f6224a128c93a58805f963a2634b5646b0551d83795bf5e6",
+        "cached": true,
+        "original": {
+          "at": "2026-12-16T21:56:40.710751+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 286.95580000021437,
+          "estimated_usd": 0.0,
+          "request_hash": "00568d99226e83b8f6224a128c93a58805f963a2634b5646b0551d83795bf5e6",
+          "cached": false
+        },
+        "prefix": "then once a farmer had a dog and",
+        "hits": [
+          {
+            "title": "Gary Farmer",
+            "url": "https://en.wikipedia.org/?curid=1717050"
+          },
+          {
+            "title": "Farmer Giles of Ham",
+            "url": "https://en.wikipedia.org/?curid=11745"
+          },
+          {
+            "title": "Bankhar dog",
+            "url": "https://en.wikipedia.org/?curid=70434453"
+          },
+          {
+            "title": "Dog",
+            "url": "https://en.wikipedia.org/?curid=4269567"
+          },
+          {
+            "title": "Dutch Shepherd",
+            "url": "https://en.wikipedia.org/?curid=2966040"
+          },
+          {
+            "title": "List of Wallace & Gromit characters",
+            "url": "https://en.wikipedia.org/?curid=56222275"
+          },
+          {
+            "title": "Swiss mountain dog",
+            "url": "https://en.wikipedia.org/?curid=2463151"
+          },
+          {
+            "title": "Bill Farmer",
+            "url": "https://en.wikipedia.org/?curid=1731464"
+          },
+          {
+            "title": "Hound Dog (song)",
+            "url": "https://en.wikipedia.org/?curid=785473"
+          },
+          {
+            "title": "Pluto (Disney)",
+            "url": "https://en.wikipedia.org/?curid=71933"
+          }
+        ],
+        "prior_failure": {
+          "at": "2026-12-16T21:56:01.090830+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 73.53249999960099
+        }
+      }
+    },
+    "en036a_15_clean": {
+      "clip": "en036a_15_clean",
+      "song_id": "en036",
+      "seconds": 15,
+      "known": true,
+      "condition": "clean",
+      "S": 6,
+      "D": 0,
+      "I": 1,
+      "N": 32,
+      "wer": 0.21875,
+      "asr_ms": 917.381899999782,
+      "decode_ms": 29.800199999954202,
+      "method": "wikipedia",
+      "status": "abstained",
+      "error": null,
+      "ranking": [],
+      "top1": 0,
+      "top3": 0,
+      "rejected": null,
+      "pool_hit": null,
+      "retrieval_ms": null,
+      "processing_ms": null,
+      "cached": true,
+      "attempts": 1,
+      "estimated_usd": 0.0,
+      "metadata": {
+        "at": "2026-12-16T21:57:33.529118+00:00",
+        "attempts": 0,
+        "http_status": 200,
+        "remote_ms": 564.0756000002511,
+        "estimated_usd": 0.0,
+        "request_hash": "63771e2ae41745f5cf4df3e51dcd286368e917d54d88fc0a95d697a8aef05dc2",
+        "cached": true,
+        "original": {
+          "at": "2026-12-16T21:57:33.529118+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 564.0756000002511,
+          "estimated_usd": 0.0,
+          "request_hash": "63771e2ae41745f5cf4df3e51dcd286368e917d54d88fc0a95d697a8aef05dc2",
+          "cached": false
+        },
+        "prefix": "up and down the city road in and",
+        "hits": [
+          {
+            "title": "City Road",
+            "url": "https://en.wikipedia.org/?curid=234208"
+          },
+          {
+            "title": "Down Cemetery Road",
+            "url": "https://en.wikipedia.org/?curid=76632829"
+          },
+          {
+            "title": "Down and Out in Paris and London",
+            "url": "https://en.wikipedia.org/?curid=49759"
+          },
+          {
+            "title": "Goin' Down the Road",
+            "url": "https://en.wikipedia.org/?curid=1712237"
+          },
+          {
+            "title": "Royal Grecian Theatre",
+            "url": "https://en.wikipedia.org/?curid=49635963"
+          },
+          {
+            "title": "Rail directions",
+            "url": "https://en.wikipedia.org/?curid=1484606"
+          },
+          {
+            "title": "Thumb signal",
+            "url": "https://en.wikipedia.org/?curid=4258313"
+          },
+          {
+            "title": "Down the Road (Manassas album)",
+            "url": "https://en.wikipedia.org/?curid=6086077"
+          },
+          {
+            "title": "Electronic toll collection",
+            "url": "https://en.wikipedia.org/?curid=370644"
+          },
+          {
+            "title": "Limehouse",
+            "url": "https://en.wikipedia.org/?curid=94161"
+          }
+        ],
+        "prior_failure": {
+          "at": "2026-12-16T21:57:01.618130+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 88.89220000037312
+        }
+      }
+    },
+    "en038a_15_clean": {
+      "clip": "en038a_15_clean",
+      "song_id": "en038",
+      "seconds": 15,
+      "known": true,
+      "condition": "clean",
+      "S": 1,
+      "D": 0,
+      "I": 0,
+      "N": 28,
+      "wer": 0.03571428571428571,
+      "asr_ms": 937.1672999996008,
+      "decode_ms": 26.493200000004435,
+      "method": "wikipedia",
+      "status": "matched",
+      "error": null,
+      "ranking": [
+        "en038"
+      ],
+      "top1": 1,
+      "top3": 1,
+      "rejected": null,
+      "pool_hit": null,
+      "retrieval_ms": null,
+      "processing_ms": null,
+      "cached": true,
+      "attempts": 1,
+      "estimated_usd": 0.0,
+      "metadata": {
+        "at": "2026-12-16T21:57:35.730202+00:00",
+        "attempts": 0,
+        "http_status": 200,
+        "remote_ms": 225.61020000011922,
+        "estimated_usd": 0.0,
+        "request_hash": "42aac0b738f49ad10df30deec5fc6b5516dce3bf4d431d9fbdbcb19a5a1a4b59",
+        "cached": true,
+        "original": {
+          "at": "2026-12-16T21:57:35.730202+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 225.61020000011922,
+          "estimated_usd": 0.0,
+          "request_hash": "42aac0b738f49ad10df30deec5fc6b5516dce3bf4d431d9fbdbcb19a5a1a4b59",
+          "cached": false
+        },
+        "prefix": "row row row your boat gently down the",
+        "hits": [
+          {
+            "title": "Row, Row, Row Your Boat",
+            "url": "https://en.wikipedia.org/?curid=3431603"
+          },
+          {
+            "title": "Glossary of rowing terms",
+            "url": "https://en.wikipedia.org/?curid=1744317"
+          },
+          {
+            "title": "Gently Down the Stream",
+            "url": "https://en.wikipedia.org/?curid=26183916"
+          },
+          {
+            "title": "Otago University Rowing Club",
+            "url": "https://en.wikipedia.org/?curid=6837538"
+          },
+          {
+            "title": "Sinking of the Titanic",
+            "url": "https://en.wikipedia.org/?curid=10185776"
+          },
+          {
+            "title": "The Amazing Race 33",
+            "url": "https://en.wikipedia.org/?curid=63905291"
+          },
+          {
+            "title": "Paragliding",
+            "url": "https://en.wikipedia.org/?curid=63501"
+          },
+          {
+            "title": "Perfect Strangers (TV series)",
+            "url": "https://en.wikipedia.org/?curid=1485652"
+          },
+          {
+            "title": "Marc Mitscher",
+            "url": "https://en.wikipedia.org/?curid=430357"
+          },
+          {
+            "title": "Wii Party",
+            "url": "https://en.wikipedia.org/?curid=27269439"
+          }
+        ],
+        "prior_failure": {
+          "at": "2026-12-16T21:57:21.424810+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 110.15459999998711
+        }
+      }
+    },
+    "en049a_05_clean": {
+      "clip": "en049a_05_clean",
+      "song_id": "en049",
+      "seconds": 5,
+      "known": true,
+      "condition": "clean",
+      "S": 0,
+      "D": 0,
+      "I": 0,
+      "N": 6,
+      "wer": 0.0,
+      "asr_ms": 752.9727999999523,
+      "decode_ms": 25.383300000612508,
+      "method": "wikipedia",
+      "status": "abstained",
+      "error": null,
+      "ranking": [],
+      "top1": 0,
+      "top3": 0,
+      "rejected": null,
+      "pool_hit": null,
+      "retrieval_ms": 425.91819999961444,
+      "processing_ms": 1204.2743000001792,
+      "cached": false,
+      "attempts": 2,
+      "estimated_usd": 0.0,
+      "metadata": {
+        "at": "2026-12-16T21:58:15.421041+00:00",
+        "attempts": 1,
+        "http_status": 200,
+        "remote_ms": 343.2813999997961,
+        "estimated_usd": 0.0,
+        "request_hash": "c464f9765eee84bf476afe9e3e30048742b995c4734ad2a014390114bbc67f45",
+        "cached": false,
+        "prefix": "ive been working on the railroad",
+        "hits": [
+          {
+            "title": "Dwight station (Chicago and Alton Railroad)",
+            "url": "https://en.wikipedia.org/?curid=58047135"
+          },
+          {
+            "title": "Goodnight, Ladies",
+            "url": "https://en.wikipedia.org/?curid=27060146"
+          },
+          {
+            "title": "Ives Manufacturing Company",
+            "url": "https://en.wikipedia.org/?curid=433196"
+          },
+          {
+            "title": "Hobo",
+            "url": "https://en.wikipedia.org/?curid=65178"
+          },
+          {
+            "title": "Dwight, Illinois",
+            "url": "https://en.wikipedia.org/?curid=111236"
+          },
+          {
+            "title": "John Henry (folklore)",
+            "url": "https://en.wikipedia.org/?curid=242118"
+          },
+          {
+            "title": "Northern Pacific Railway",
+            "url": "https://en.wikipedia.org/?curid=498246"
+          },
+          {
+            "title": "Hell on Wheels (TV series)",
+            "url": "https://en.wikipedia.org/?curid=28853484"
+          },
+          {
+            "title": "MTH Electric Trains",
+            "url": "https://en.wikipedia.org/?curid=712096"
+          },
+          {
+            "title": "The Big Rock Candy Mountains",
+            "url": "https://en.wikipedia.org/?curid=158507"
+          }
+        ],
+        "prior_failure": {
+          "at": "2026-12-16T21:57:41.233919+00:00",
+          "attempts": 1,
+          "http_status": 200,
+          "remote_ms": 81.9763999998031
+        }
+      }
+    }
+  }
+}

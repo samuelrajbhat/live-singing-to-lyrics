@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "providers": [
+    "whisper",
+    "gemini"
+  ],
+  "available": {
+    "whisper": {
+      "route": "local",
+      "model": "Systran/faster-whisper-base.en"
+    },
+    "gemini": {
+      "route": "transcriptions",
+      "model": "gemini-3.5-transcribe"
+    },
+    "audio_chat": {
+      "route": "audio_chat",
+      "model": "gpt-audio-1.5"
+    }
+  },
+  "language": "en",
+  "audio_prompt": "Transcribe exactly the English words sung in this audio. Output only the words you hear. Preserve repeats. Do not identify the song or add words."
+}

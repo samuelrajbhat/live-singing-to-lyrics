@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-16T21:49:28.000010+00:00",
+  "base": "https://api.aigateway.umn.edu",
+  "key_present": false,
+  "requested": "gpt-5.4-nano",
+  "models": {
+    "at": "2026-12-16T21:49:28.000054+00:00",
+    "attempts": 1,
+    "http_status": 401,
+    "remote_ms": 99.08729999915522,
+    "error": "HTTP 401"
+  },
+  "tools": {
+    "at": "2026-12-16T21:49:28.099179+00:00",
+    "attempts": 1,
+    "http_status": 401,
+    "remote_ms": 46.94310000013502,
+    "error": "HTTP 401"
+  },
+  "chat": {
+    "skipped": "Requires --chat, a key and a listed model"
+  }
+}

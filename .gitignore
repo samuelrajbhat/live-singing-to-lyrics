@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+data/audio/
+data/private/
+*.wav
+*.mp3
+*.flac
+results/private*
+*.tmp
+CSCI5511_research_handoff.zip

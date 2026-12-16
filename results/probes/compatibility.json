@@ -1,0 +1,147 @@
+{
+  "timestamp": "2026-12-16T22:26:56.567879+00:00",
+  "checks": {
+    "gpt-6.1-sol": {
+      "status": "unavailable",
+      "error": "HTTP 422 ExceededBudget",
+      "metadata": {
+        "at": "2026-12-16T22:26:57.100696+00:00",
+        "attempts": 1,
+        "requested": "gpt-6.1-sol",
+        "endpoint": "/chat/completions",
+        "history": [
+          {
+            "status": 422,
+            "ms": 108.39390000001004,
+            "reserved_usd": 0.010136,
+            "estimated_usd": null
+          }
+        ],
+        "estimated_usd": null,
+        "http_status": 422,
+        "error_code": "ExceededBudget",
+        "remote_ms": 112.99640000015643
+      }
+    },
+    "gpt-6-luna": {
+      "status": "unavailable",
+      "error": "HTTP 422 ExceededBudget",
+      "metadata": {
+        "at": "2026-12-16T22:26:57.233273+00:00",
+        "attempts": 1,
+        "requested": "gpt-6-luna",
+        "endpoint": "/chat/completions",
+        "history": [
+          {
+            "status": 422,
+            "ms": 116.11609999999928,
+            "reserved_usd": 0.0005067,
+            "estimated_usd": null
+          }
+        ],
+        "estimated_usd": null,
+        "http_status": 422,
+        "error_code": "ExceededBudget",
+        "remote_ms": 119.9637999998231
+      }
+    },
+    "gemini-3.5-transcribe": {
+      "status": "unavailable",
+      "error": "HTTP 422 ExceededBudget",
+      "metadata": {
+        "at": "2026-12-16T22:26:57.365510+00:00",
+        "attempts": 1,
+        "requested": "gemini-3.5-transcribe",
+        "endpoint": "/audio/transcriptions",
+        "history": [
+          {
+            "status": 422,
+            "ms": 153.64560000034544,
+            "reserved_usd": 0.01,
+            "estimated_usd": null
+          }
+        ],
+        "estimated_usd": null,
+        "http_status": 422,
+        "error_code": "ExceededBudget",
+        "remote_ms": 157.1073000004617
+      }
+    },
+    "gpt-audio-1.5": {
+      "status": "unavailable",
+      "error": "HTTP 422 ExceededBudget",
+      "metadata": {
+        "at": "2026-12-16T22:26:57.535133+00:00",
+        "attempts": 1,
+        "requested": "gpt-audio-1.5",
+        "endpoint": "/chat/completions",
+        "history": [
+          {
+            "status": 422,
+            "ms": 238.78229999991163,
+            "reserved_usd": 0.05,
+            "estimated_usd": null
+          }
+        ],
+        "estimated_usd": null,
+        "http_status": 422,
+        "error_code": "ExceededBudget",
+        "remote_ms": 241.9529999997394
+      }
+    }
+  },
+  "base": "https://api.aigateway.umn.edu",
+  "authentication": "Authorization Bearer",
+  "routes": {
+    "/models": [
+      "get"
+    ],
+    "/chat/completions": [
+      "post"
+    ],
+    "/audio/transcriptions": [
+      "post"
+    ],
+    "/search": [
+      "post"
+    ]
+  },
+  "discovery": {
+    "timestamp": "2026-12-16T22:26:57.092267+00:00",
+    "base": "https://api.aigateway.umn.edu",
+    "model_count": 54,
+    "modes": {
+      "gpt-6.1-sol": "chat",
+      "gpt-5.4-nano": "chat",
+      "gemini-3.5-transcribe": "audio_transcription",
+      "gpt-audio-1.5": "chat",
+      "gpt-6-luna": "chat"
+    },
+    "metadata": {
+      "at": "2026-12-16T22:26:56.883120+00:00",
+      "attempts": 1,
+      "requested": "discovery",
+      "endpoint": "/models",
+      "history": [
+        {
+          "status": 200,
+          "ms": 198.29800000024989,
+          "reserved_usd": 0,
+          "estimated_usd": 0
+        }
+      ],
+      "estimated_usd": 0,
+      "http_status": 200,
+      "usage": {},
+      "cost_source": "discovery",
+      "remote_ms": 201.8102000001818
+    }
+  },
+  "limits": {
+    "attempts": 9,
+    "estimated_usd": 0.0,
+    "unpriced_reserves_usd": 0.0909147,
+    "request_limit": 350,
+    "budget_usd": 3.0
+  }
+}
